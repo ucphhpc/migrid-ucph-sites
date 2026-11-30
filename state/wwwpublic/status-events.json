@@ -23,7 +23,7 @@
   },
   {
     "status": "AUTO",
-    "work_start": " 2026-12-02T16:30:00+01:00",
+    "work_start": "2026-12-02T16:30:00+01:00",
     "systems": [
       "ALL"
     ],
@@ -473,7 +473,7 @@
     "announce_start": "2026-05-06T09:00:00+02:00",
     "title": {
       "EN": "Planned SIF maintenance",
-      "DK": "Plangt vedligehold af SIF"
+      "DK": "Planlagt vedligehold af SIF"
     },
     "services": [
       "ALL"
