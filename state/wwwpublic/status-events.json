@@ -2,6 +2,27 @@
 [
   {
     "status": "AUTO",
+    "work_start": "2026-12-16T13:15:00+01:00",
+    "systems": [
+      "SIF"
+    ],
+    "announce_start": "2026-12-16T14:15:00+01:00",
+    "title": {
+      "EN": "Technical SIF disturbances",
+      "DK": "Teknisk forstyrrelse på SIF"
+    },
+    "services": [
+      "ALL"
+    ],
+    "work_end": "2026-12-16T20:00:00+01:00",
+    "description": {
+      "EN": "We have registered issue with the SIF backend, and are working to fix it.",
+      "DK": "Vi har opdateret en fejl i SIFs backend. Vi arbejder på at løse problemet."
+    },
+    "announce_end": "2026-12-18T12:00:00+01:00"
+  },
+  {
+    "status": "AUTO",
     "work_start": "2026-12-07T20:00:00+01:00",
     "systems": [
       "ERDA"
