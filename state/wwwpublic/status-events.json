@@ -1,5 +1,26 @@
-
 [
+   {
+    "status": "AUTO",
+    "work_start": "2026-12-16T21:00:00+01:00",
+    "systems": [
+      "ERDA"
+    ],
+    "announce_start": "2026-12-16T20:00:00+01:00",
+    "title": {
+      "EN": "Unplanned system maintenance of DAG/MODI",
+      "DK": "Uplanlagt vedligehold af DAG/MODI"
+    },
+    "services": [
+      "DAG",
+      "MODI"
+    ],
+    "work_end": "2026-12-17T15:00:00+01:00",
+    "description": {
+      "EN": "We have to extraodinarily apply a fix to the DAG/MODI service in order to apply some security fixes. This will cause downtime for the services in the alloacated timeslot.",
+      "DK": "Vi er nød til at udføre en ekstraordinær opdatering på DAG/MODI tjenesterne for at tilføje nogle sikkershedsrettelser. Dette vil føre til nedetid på tjenesterne i den allokeret tidsperiode."
+    },
+    "announce_end": "2026-12-18T12:00:00+01:00"
+  },
   {
     "status": "AUTO",
     "work_start": "2026-12-16T13:15:00+01:00",
