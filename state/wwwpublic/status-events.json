@@ -14,12 +14,12 @@
       "DAG",
       "MODI"
     ],
-    "work_end": "2026-12-17T15:00:00+01:00",
+    "work_end": "2026-12-18T15:00:00+01:00",
     "description": {
       "EN": "We have to extraodinarily apply a fix to the DAG/MODI service in order to apply some security fixes. This will cause downtime for the services in the allocated timeslot. Currently the DAG GPU notebooks and new jobs on the MODI compute nodes are unavailable updates on this will follow.",
       "DK": "Vi er nød til at udføre en ekstraordinær opdatering på DAG/MODI tjenesterne for at tilføje nogle sikkershedsrettelser. Dette vil føre til nedetid på tjenesterne i den allokeret tidsperiode. For nuværende er DAG GPU Notebooks utilgængelige, samt nye jobs på MODI compute noderne, flere opdatering vil følge her."
     },
-    "announce_end": "2026-12-18T12:00:00+01:00"
+    "announce_end": "2026-12-19T12:00:00+01:00"
   },
   {
     "status": "AUTO",
