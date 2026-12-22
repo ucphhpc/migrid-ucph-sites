@@ -16,8 +16,8 @@
     ],
     "work_end": "2026-12-30T15:00:00+01:00",
     "description": {
-      "EN": "We have to extraodinarily apply a fix to the DAG/MODI service in order to apply some security fixes. This will cause downtime for the services in the allocated timeslot. Currently the DAG GPU notebooks are still  unavailable while most nodes on MODI should now be operating as expected. Any other updates on this will be posted here.",
-      "DK": "Vi er nød til at udføre en ekstraordinær opdatering på DAG/MODI tjenesterne for at tilføje nogle sikkershedsrettelser. Dette vil føre til nedetid på tjenesterne i den allokeret tidsperiode. For nuværende er DAG GPU notebooks stadig utilgængelige, mens de fleste noder på MODI nu skal være i drift. Yderligere opdateringer vil blive annonceret her hvis det er nødvendigt."
+      "EN": "We have to extraordinarily apply a fix to the DAG/MODI service in order to introduce some security fixes. This will cause downtime for the services in the allocated timeslot. Currently the DAG GPU notebooks are still unavailable while the MODI nodes should now be operating as expected. Any other updates on this will be posted here.",
+      "DK": "Vi er nød til at udføre en ekstraordinær opdatering på DAG/MODI tjenesterne for at tilføje nogle sikkershedsrettelser. Dette vil føre til nedetid på tjenesterne i den allokeret tidsperiode. For nuværende er DAG GPU notebooks stadig utilgængelige, mens noderne på MODI forventes at være tilbage i drift. Yderligere opdateringer vil blive annonceret her hvis det er nødvendigt."
     },
     "announce_end": "2026-12-21T12:00:00+01:00"
   },
@@ -60,7 +60,7 @@
     "work_end": "2026-12-08T07:59:00+01:00",
     "description": {
       "EN": "We have to extraodinarily apply a fix to the DAG/MODI service in order to apply some security fixes. This will cause downtime for the services in the alloacated timeslot.",
-      "DK": "Vi er nød til at udføre en ekstraordinær opdatering på DAG/MODI tjenesterne for at tilføje nogle sikkershedsrettelser. Dette vil føre til nedetid på tjenesterne i den allokeret tidsperiode."
+      "DK": "Vi er nød til at udføre en ekstraordinær opdatering på DAG/MODI tjenesterne for at tilføje nogle sikkerhedsrettelser. Dette vil føre til nedetid på tjenesterne i den allokerede tidsperiode."
     },
     "announce_end": "2026-12-09T12:00:00+01:00"
   },
